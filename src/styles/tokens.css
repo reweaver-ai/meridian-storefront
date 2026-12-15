@@ -40,6 +40,7 @@
 
   --motion-fast: 160ms;
   --motion-base: 260ms;
+  --motion-spin: 800ms;
   --motion-ease: cubic-bezier(.2, .7, .3, 1);
 
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;

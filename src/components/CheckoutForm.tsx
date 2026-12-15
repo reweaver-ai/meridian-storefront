@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import './CheckoutForm.css';
 import { money } from '../lib/format';
+import { Spinner } from './Spinner';
 
 interface CheckoutFormProps {
   totalCents: number;
@@ -119,7 +120,14 @@ export function CheckoutForm({ totalCents, itemCount, onPlaceOrder, onBack }: Ch
       </fieldset>
 
       <button className="btn btn--accent btn--block" type="submit" disabled={submitting}>
-        {submitting ? 'Placing order…' : `Place order · ${money(totalCents)}`}
+        {submitting ? (
+          <>
+            <Spinner size="small" />
+            Placing order…
+          </>
+        ) : (
+          `Place order · ${money(totalCents)}`
+        )}
       </button>
 
       <ul className="checkoutform__trust">

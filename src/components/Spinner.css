@@ -1,0 +1,18 @@
+.spinner {
+  animation: spinner-turn var(--motion-spin) linear infinite;
+  border: var(--border-thick) solid currentColor;
+  border-radius: var(--radius-pill);
+  border-right-color: transparent;
+  display: inline-block;
+  flex: none;
+  height: 1em;
+  width: 1em;
+}
+
+.spinner--small { font-size: var(--text-m); }
+.spinner--medium { font-size: var(--text-xl); }
+.spinner--large { font-size: var(--text-3xl); }
+
+@keyframes spinner-turn {
+  to { transform: rotate(360deg); }
+}
