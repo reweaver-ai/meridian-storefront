@@ -15,7 +15,7 @@
 
 .wishlistbutton svg { fill: none; height: 18px; stroke: currentColor; stroke-width: 1.6; width: 18px; }
 
-.wishlistbutton:hover { color: var(--color-accent); }
+.wishlistbutton:hover { color: #c15f1e; }
 .wishlistbutton:active { transform: scale(.92); }
 
 .wishlistbutton[aria-pressed='true'] { color: var(--color-accent); }
